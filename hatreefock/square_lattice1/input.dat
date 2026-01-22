@@ -1,0 +1,5 @@
+8478    	! seed_value
+8               ! twice of unit_cells in x
+1.0d0	        ! hopping
+8.0d0	        ! U 
+0.50d0          ! filling
